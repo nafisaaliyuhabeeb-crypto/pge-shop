@@ -53,7 +53,7 @@
     "discount": 15,
     "category": "Electronics",
     "desc": "High Quality product, quality sound, easy to use, share with someone you like.",
-    "is_sold_out": false,
+    "is_sold_out": true,
     "image": "https://cdn.jsdelivr.net/gh/nafisaaliyuhabeeb-crypto/pge-shop@main/images/1791030804263_1_rlot4kq_00000012088210a7fc0e039ab9043e.jpg",
     "images": [
       "https://cdn.jsdelivr.net/gh/nafisaaliyuhabeeb-crypto/pge-shop@main/images/1791030804263_1_rlot4kq_00000012088210a7fc0e039ab9043e.jpg",
